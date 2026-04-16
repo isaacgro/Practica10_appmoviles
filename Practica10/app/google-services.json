@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "156659422990",
+    "firebase_url": "https://practica8-55e9d-default-rtdb.firebaseio.com",
+    "project_id": "practica8-55e9d",
+    "storage_bucket": "practica8-55e9d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156659422990:android:ac75c3cabdb48ab532e95f",
+        "android_client_info": {
+          "package_name": "guerrero.isaac.practica10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1CXfDiUaid5P6hd9C92HglEvZYk_1ylg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156659422990:android:b94d15442009f71632e95f",
+        "android_client_info": {
+          "package_name": "guerrero.isaac.practica8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1CXfDiUaid5P6hd9C92HglEvZYk_1ylg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
